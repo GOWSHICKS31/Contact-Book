@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Arun Kumar",
+        "phone": "9876543210",
+        "email": "arun@example.com"
+    },
+    {
+        "name": "Priya",
+        "phone": "9123456780",
+        "email": ""
+    }
+]
